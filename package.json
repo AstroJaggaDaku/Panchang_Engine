@@ -1,0 +1,9 @@
+{
+  "name": "jd-panchang",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "swisseph": "^2.10.3",
+    "luxon": "^3.4.0"
+  }
+}
